@@ -1,1 +1,1 @@
-You can play beta version at http://tux4me-gsoc.appspot.com/
+You can play the beta version at http://tux4me-gsoc.appspot.com/
