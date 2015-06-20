@@ -12,7 +12,7 @@ Two boxes will be present. During the play either of the box will get a set cons
 ![Drift ME Snapshot](https://c1.staticflickr.com/1/354/18773457698_00ce5c1c1b_z.jpg)
 
 ### Implementation style:
-In the set a random number and a random alphabet is chosen and displayed in a randomly chosen box with a predefined question. The user answer is verified in the run time. He /she is given 3 lifelines and infinite no of levels to play with.
+In the set a random number and a random alphabet is chosen and displayed in a randomly chosen box with a predefined question. The user answer is verified in the run time. He /she is given 3 lifelines per level and infinite no of levels to play with.
 
 
 ***
